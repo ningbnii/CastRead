@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="CastRead banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#13213F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <g opacity="0.16" fill="url(#accent)">
+    <rect x="64" y="236" width="8" height="28" rx="4"/>
+    <rect x="82" y="218" width="8" height="46" rx="4"/>
+    <rect x="100" y="202" width="8" height="62" rx="4"/>
+    <rect x="118" y="226" width="8" height="38" rx="4"/>
+    <rect x="136" y="192" width="8" height="72" rx="4"/>
+    <rect x="154" y="210" width="8" height="54" rx="4"/>
+    <rect x="172" y="230" width="8" height="34" rx="4"/>
+    <rect x="190" y="214" width="8" height="50" rx="4"/>
+    <rect x="208" y="198" width="8" height="66" rx="4"/>
+    <rect x="226" y="222" width="8" height="42" rx="4"/>
+    <rect x="244" y="232" width="8" height="32" rx="4"/>
+  </g>
+  <circle cx="1110" cy="100" r="170" fill="#7DD3FC" opacity="0.07"/>
+  <circle cx="1210" cy="270" r="140" fill="#A78BFA" opacity="0.08"/>
+  <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="126" fill="#E2E8F0" font-size="76" font-weight="700" letter-spacing="1">CastRead</text>
+    <text x="66" y="174" fill="url(#accent)" font-size="24" font-weight="600">安卓本地听书 · 基于 NeuTTS 的分角色实时朗读</text>
+    <text x="66" y="284" fill="#94A3B8" font-size="18" letter-spacing="2">ANDROID · NEUTTS · LOCAL · STREAMING · MULTI-ROLE</text>
+  </g>
+  <g transform="translate(930 92)">
+    <rect width="250" height="116" rx="20" fill="#FFFFFF" opacity="0.05" stroke="#7DD3FC" stroke-opacity="0.25"/>
+    <g fill="url(#accent)">
+      <rect x="26" y="52" width="7" height="14" rx="3.5"/>
+      <rect x="43" y="40" width="7" height="38" rx="3.5"/>
+      <rect x="60" y="28" width="7" height="62" rx="3.5"/>
+      <rect x="77" y="44" width="7" height="30" rx="3.5"/>
+      <rect x="94" y="18" width="7" height="82" rx="3.5"/>
+      <rect x="111" y="38" width="7" height="42" rx="3.5"/>
+      <rect x="128" y="50" width="7" height="18" rx="3.5"/>
+      <rect x="145" y="34" width="7" height="50" rx="3.5"/>
+      <rect x="162" y="46" width="7" height="26" rx="3.5"/>
+      <rect x="179" y="26" width="7" height="66" rx="3.5"/>
+      <rect x="196" y="44" width="7" height="30" rx="3.5"/>
+      <rect x="213" y="54" width="7" height="12" rx="3.5"/>
+    </g>
+  </g>
+</svg>
