@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="CastRead banner" width="100%">
+  <img src="docs/assets/banner-en.svg" alt="CastRead banner" width="100%">
 </p>
 
 # CastRead
@@ -58,7 +58,7 @@ See [ROADMAP.md](ROADMAP.md) for the phased plan.
 ### Demo
 
 <p align="center">
-  <img src="docs/assets/demo-placeholder.svg" alt="CastRead demo placeholder" width="80%">
+  <img src="docs/assets/demo-placeholder-en.svg" alt="CastRead demo placeholder" width="80%">
 </p>
 
 <p align="center"><sub>Demo GIF coming soon — progress updates will land here first.</sub></p>

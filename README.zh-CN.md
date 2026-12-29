@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="CastRead banner" width="100%">
+  <img src="docs/assets/banner-zh-CN.svg" alt="CastRead banner" width="100%">
 </p>
 
 # CastRead
@@ -52,7 +52,7 @@ CastRead 是一款**安卓本地听书**应用：把 EPUB / TXT 书籍导入手�
 ### 演示
 
 <p align="center">
-  <img src="docs/assets/demo-placeholder.svg" alt="CastRead demo placeholder" width="80%">
+  <img src="docs/assets/demo-placeholder-zh-CN.svg" alt="CastRead demo placeholder" width="80%">
 </p>
 
 <p align="center"><sub>效果演示 GIF 待补，开发进展会第一时间更新在这里。</sub></p>
