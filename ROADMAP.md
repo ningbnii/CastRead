@@ -1,47 +1,49 @@
 # CastRead Roadmap
 
-> 状态：🚧 早期开发中。以下阶段会随进展调整，完成一项勾选一项。
+<p align="center"><strong>English</strong> · <a href="ROADMAP.zh-CN.md">简体中文</a></p>
 
-## 一句话目标
+> Status: 🚧 early development. Phases will evolve as work progresses; each item gets checked off when done.
 
-安卓本地听书，基于 NeuTTS 的分角色实时朗读：离线、流式、多音色。
+## One-line goal
 
-## 阶段 0：项目占位与公开规划（进行中）
+Android local audiobook reader with NeuTTS — offline, streaming, multi-role narration.
 
-- [x] 确认项目名 `CastRead` 并创建仓库
-- [x] 公开 README、路线图与定位
-- [ ] 确定技术栈与模块边界
-- [ ] 完成 Android 工程骨架
+## Phase 0: Project placeholder and public plan (in progress)
 
-## 阶段 1：文本理解
+- [x] Confirm the name `CastRead` and create the repository
+- [x] Publish README, roadmap, and positioning
+- [ ] Decide the tech stack and module boundaries
+- [ ] Bootstrap the Android project
 
-- [ ] EPUB / TXT 导入与章节切分
-- [ ] 旁白与对话识别
-- [ ] 角色抽取与说话人归属
-- [ ] 解析结果可视化与手动修正
+## Phase 1: Text understanding
 
-## 阶段 2：语音引擎
+- [ ] EPUB / TXT import and chapter splitting
+- [ ] Narration and dialogue detection
+- [ ] Character extraction and speaker attribution
+- [ ] Parse-result preview and manual corrections
 
-- [ ] 接入 NeuTTS 本地推理
-- [ ] 流式合成，测量首音延迟（目标 47ms）
-- [ ] 参考音频管理与音色克隆
-- [ ] 角色到音色的映射与调度
+## Phase 2: Speech engine
 
-## 阶段 3：安卓体验
+- [ ] Integrate on-device NeuTTS inference
+- [ ] Streaming synthesis and first-audio latency benchmarks (target: 47ms)
+- [ ] Reference audio management and voice cloning
+- [ ] Character-to-voice mapping and scheduling
 
-- [ ] 书库与阅读界面
-- [ ] 播放器与进度控制
-- [ ] 后台播放、MediaSession、通知栏与锁屏控制
-- [ ] 多个角色音色实时切换
+## Phase 3: Android experience
 
-## 阶段 4：发布
+- [ ] Library and reader UI
+- [ ] Player and playback controls
+- [ ] Background playback, MediaSession, notification and lock-screen controls
+- [ ] Real-time voice switching across characters
 
-- [ ] 安装包（APK）与首次公开演示
-- [ ] 贡献指南与许可证
-- [ ] 兼容设备列表与性能数据
+## Phase 4: Release
 
-## 非目标（暂不做）
+- [ ] Installable APK and first public demo
+- [ ] Contribution guidelines and license
+- [ ] Supported-device list and performance data
 
-- 云 TTS 依赖（坚持本地优先）
-- 在线书源与社区功能
-- iOS / 桌面端（先做好安卓）
+## Non-goals (for now)
+
+- Cloud TTS dependencies (local-first)
+- Online book sources and community features
+- iOS / desktop (focus on Android first)
